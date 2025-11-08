@@ -1,3 +1,69 @@
+*{
+  box-sizing:border-box;
+  font-family:Alice;
+  color:#573A37;
+  font-size:16px;
+  line-height: 150%;
+  margin:0;
+  padding:0;
+
+}
+
+h1, h2 {
+  color: #291B1A;
+}
+
 img {
   border-radius:16px;
+  width:742px;
+  height: 400px;
+  margin:24px;
+}
+
+#page {
+  background-image:url('assets/img/bg-image.jpg');
+  box-sizing: border-box;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding:48px 239px;
+}
+
+main {
+  box-sizing: border-box;
+  margin:auto;
+  width: 800px;
+  height:1440px;
+  border-radius:24px;
+  background-color:#F0E8C2;
+}
+
+section {
+  padding:0 48px;
+}
+
+#about h1 {
+  margin: 0 0 4px 0 ;
+  line-height: 140%;
+  font-size:40px;
+}
+
+#about p + p {
+  margin-top: 10px;
+}
+
+
+#igredients {
+  margin: 24px 0;
+}
+
+h2 {
+  font-size: 24px;
+}
+
+ul {
+  margin:8px 0 0 25px;
+}
+
+#preparation {
+  margin: 0 0 48px 0;
 }
